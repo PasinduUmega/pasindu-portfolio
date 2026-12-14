@@ -1,0 +1,24 @@
+PROJECT IMAGES GO IN THIS FOLDER
+================================
+
+1. Take a screenshot of your project (landscape, about 1600x1000 is ideal).
+2. Save it here, for example:  ridelink.jpg
+3. Open index.html, find PROJECT_IMAGES near the top of the script,
+   and type the file name next to the project:
+
+     ridelink:  'ridelink.jpg',
+
+4. Save and refresh the page.
+
+Project names in PROJECT_IMAGES:
+  ridelink   RideLink microservices
+  foodrush   Food Rush delivery app
+  wildfire   Wildfire risk prediction
+  watertank  Smart water tank controller
+  apartment  Apartment sales system
+  grocery    Online grocery system
+
+Tips
+- .jpg, .png and .webp all work. Keep each file under about 500 KB so the page loads fast.
+- Names are case-sensitive on most hosts: RideLink.JPG is not ridelink.jpg.
+- If a name is wrong or the file is missing, the page shows the generated cover instead.
